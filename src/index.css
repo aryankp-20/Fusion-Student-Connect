@@ -1,0 +1,18 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:#e4e9f3;--hi:#ffffff;--lo:#b9c3d9;--ink:#1e293b}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.neu{background:var(--bg);border-radius:1.25rem;box-shadow:8px 8px 18px var(--lo),-8px -8px 18px var(--hi);transition:box-shadow .2s,transform .2s}
+.neu-in{background:var(--bg);border-radius:.9rem;box-shadow:inset 4px 4px 9px var(--lo),inset -4px -4px 9px var(--hi)}
+.neu-btn{background:var(--bg);border-radius:.9rem;box-shadow:5px 5px 11px var(--lo),-5px -5px 11px var(--hi);transition:box-shadow .15s,transform .15s,color .15s;cursor:pointer;min-height:40px}
+.neu-btn:hover{transform:translateY(-1px)}
+.neu-btn:active,.neu-btn[aria-pressed=true],.neu-btn.on{box-shadow:inset 3px 3px 7px var(--lo),inset -3px -3px 7px var(--hi);transform:none}
+.neu-btn:disabled{cursor:not-allowed;transform:none}
+.neu-primary{background:linear-gradient(135deg,#1e3a8a,#5b4bc4);color:#fff;box-shadow:5px 5px 11px var(--lo),-4px -4px 10px var(--hi)}
+.neu-primary:active{box-shadow:inset 3px 3px 8px #142a68,inset -2px -2px 6px #7a6bdc}
+.neu-lift:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid #4f46e5;outline-offset:2px}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.5)}100%{transform:scale(1)}}
+.pop{animation:pop .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fade{animation:fade .25s ease}
+@media (prefers-reduced-motion:reduce){.pop,.fade,.animate-pulse{animation:none}.neu-btn,.neu{transition:none}}
